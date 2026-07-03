@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "tailwindcss";
+
+@theme {
+--breakpoint-media1176: 1176px;
+--breakpoint-media670:670px;
+--breakpoint-media590:590px;
+  /* --background-image-testimonialSection: url(''); custom */
+}
+
+
+/* custom class */
