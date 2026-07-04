@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "tailwindcss";
 
 @theme {
 --breakpoint-media1176: 1176px;
@@ -7,6 +6,8 @@
 --breakpoint-media590:590px;
   /* --background-image-testimonialSection: url(''); custom */
 }
-
+.clickAble {
+  @apply flex flex-col text-white absolute right-5 top-5 gap-4 bg-black px-7 py-8;
+}
 
 /* custom class */

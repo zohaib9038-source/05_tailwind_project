@@ -23,7 +23,8 @@
         <a href="#testimoials">Testimoials</a>
         <a href="#Contact">Contact</a>
       </nav>
-      <p class="text-5xl md:hidden">☰</p>
+      <p data-toggle="navigation" id="navigation" class="text-5xl cursor-pointer md:hidden">☰</p>
+      <span data-toggle="cross" id="cross" class="hidden cursor-pointer relative">X</span>
     </header>
     <section
       id="hero"
@@ -167,6 +168,41 @@
             confort is literally the next level. Much recommended!”
           </p>
         </div>
+      </div>
+    </section>
+
+     <!-- Contact section -->
+    <section id="Contact" class="px-6 mt-20 flex  flex-col  lg:flex-row justify-between md:px-12 max-w-[1440px] mx-auto">
+      <div class="self-center self-start md:self-center shrink-0 mb-5 lg:mb-0">
+        <h2  class="text-3xl md:text-6xl font-bold">Contact Us</h2>
+        <p class="max-w-[180px] my-8">
+          THE SHOE COMPANY, Dallas, Texas, USA +1 5590 1120 9910
+        </p>
+        <div class=" flex space-x-4">
+          <a href="#">
+            <img src="../images/facebook.svg" alt="facebook icon" />
+          </a>
+          <a href="#">
+            <img src="../images/instagram.svg" alt="instagram icon" />
+          </a>
+          <a href="#">
+            <img src="../images/twitch.svg" alt="twitch icon" />
+          </a>
+          <a href="#">
+            <img src="../images/youtube.svg" alt="youtube icon" />
+          </a>
+        </div>
+      </div>
+      <div class="w-full">
+        <iframe
+          class="w-full max-w-xl mx-auto lg:mx-0 lg:ml-auto"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d214587.60090726364!2d-96.87198002011303!3d32.82058616531825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864c19f77b45974b%3A0xb9ec9ba4f647678f!2sDallas%2C%20TX%2C%20USA!5e0!3m2!1sen!2sin!4v1679084925294!5m2!1sen!2sin"
+          height="650"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
       </div>
     </section>
   </body>
